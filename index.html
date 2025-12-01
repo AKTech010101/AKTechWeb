@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AK Tech - We Build Smart Systems for Your Business. Professional software development including websites, mobile apps, AI systems, desktop applications, and automation solutions.">
+    <meta name="keywords" content="software development, web development, mobile apps, AI systems, automation, robotics, custom software solutions">
+    <meta name="author" content="AK Tech">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aktech.com/">
+    <meta property="og:title" content="AK Tech - Smart Systems for Your Business">
+    <meta property="og:description" content="We Build Smart Systems for Your Business. Professional software development services including websites, mobile apps, AI systems, and automation solutions.">
+    <meta property="og:image" content="https://aktech.com/assets/images/hero-background.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://aktech.com/">
+    <meta property="twitter:title" content="AK Tech - Smart Systems for Your Business">
+    <meta property="twitter:description" content="We Build Smart Systems for Your Business. Professional software development services.">
+    <meta property="twitter:image" content="https://aktech.com/assets/images/hero-background.png">
+    
+    <title>AK Tech - Smart Systems for Your Business</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="logo">
+                    <img src="assets/images/logo.png" alt="AK Tech Logo" class="logo-img">
+                    <span class="logo-text">AK Tech</span>
+                </a>
+                <div class="nav-actions">
+                    <button class="language-switcher" id="languageSwitcher" aria-label="Switch language">
+                        <span class="lang-text" data-i18n="lang">English</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12h-4M3 12h4M12 3v4M12 17v4M6.34 6.34l2.83 2.83M14.83 14.83l2.83 2.83M17.66 6.34l-2.83 2.83M9.17 14.83l-2.83 2.83"></path>
+                        </svg>
+                    </button>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav.about">About</a></li>
+                    <li><a href="#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+                    <li><a href="#why-choose" class="nav-link" data-i18n="nav.whyChoose">Why Choose Us</a></li>
+                    <li><a href="#process" class="nav-link" data-i18n="nav.process">Process</a></li>
+                    <li><a href="#contact" class="nav-link cta-link" data-i18n="nav.getStarted">Get Started</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <img src="assets/images/logo.png" alt="AK Tech Logo" class="hero-logo-img">
+                </div>
+                <h1 class="hero-title" data-i18n="hero.title">We Build Smart Systems<br>for Your Business</h1>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">Transform your business with cutting-edge software solutions. From web applications to AI systems, we deliver excellence.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary" data-i18n="hero.cta1">Get Free Consultation</a>
+                    <a href="#services" class="btn btn-secondary" data-i18n="hero.cta2">Our Services</a>
+                    <a href="https://wa.me/201044802022" target="_blank" class="btn btn-whatsapp" data-i18n="hero.whatsapp">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                        </svg>
+                        <span data-i18n="hero.whatsapp">Contact Us on WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span data-i18n="hero.scroll">Scroll</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="about.title">About AK Tech</h2>
+                <p class="section-subtitle" data-i18n="about.subtitle">Your trusted partner in digital transformation</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description" data-i18n="about.desc1">
+                        At AK Tech, we specialize in building intelligent software systems that drive business growth. 
+                        With expertise spanning web development, mobile applications, AI integration, and automation solutions, 
+                        we transform complex challenges into elegant, scalable solutions.
+                    </p>
+                    <p class="about-description" data-i18n="about.desc2">
+                        Our team combines technical excellence with business acumen to deliver systems that not only 
+                        meet your current needs but also scale with your future ambitions. We believe in building 
+                        partnerships, not just projects.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">100+</div>
+                            <div class="stat-label" data-i18n="about.stat1">Projects Delivered</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label" data-i18n="about.stat2">Happy Clients</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label" data-i18n="about.stat3">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="services.title">Our Services</h2>
+                <p class="section-subtitle" data-i18n="services.subtitle">Comprehensive software solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.service1.title">Website & Web Systems</h3>
+                    <p class="service-description" data-i18n="services.service1.desc">Modern, responsive websites and powerful web applications that engage users and drive results.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="M6 8h12M6 12h12M6 16h8"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.service2.title">Desktop Systems</h3>
+                    <p class="service-description" data-i18n="services.service2.desc">Robust desktop applications built for performance, security, and seamless user experience.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.service3.title">AI Systems</h3>
+                    <p class="service-description" data-i18n="services.service3.desc">Intelligent AI solutions that automate processes, analyze data, and enhance decision-making.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                            <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.service4.title">Mobile Applications</h3>
+                    <p class="service-description" data-i18n="services.service4.desc">Native and cross-platform mobile apps that deliver exceptional user experiences on iOS and Android.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path d="M12 1v6m0 6v6M5.64 5.64l4.24 4.24m4.24 4.24l4.24 4.24M1 12h6m6 0h6M5.64 18.36l4.24-4.24m4.24-4.24l4.24-4.24"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.service5.title">Automation & Robotics</h3>
+                    <p class="service-description" data-i18n="services.service5.desc">Advanced automation systems and robotics solutions that optimize operations and reduce costs.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.service6.title">Custom Digital Solutions</h3>
+                    <p class="service-description" data-i18n="services.service6.desc">Tailored software solutions designed specifically for your unique business requirements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose" id="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="whyChoose.title">Why Choose AK Tech</h2>
+                <p class="section-subtitle" data-i18n="whyChoose.subtitle">What sets us apart in the industry</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title" data-i18n="whyChoose.feature1.title">Proven Expertise</h3>
+                    <p class="feature-description" data-i18n="whyChoose.feature1.desc">Years of experience delivering complex software solutions across diverse industries.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></svg>
+                    </div>
+                    <h3 class="feature-title" data-i18n="whyChoose.feature2.title">Cutting-Edge Technology</h3>
+                    <p class="feature-description" data-i18n="whyChoose.feature2.desc">We leverage the latest technologies and frameworks to build future-proof solutions.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title" data-i18n="whyChoose.feature3.title">Dedicated Support</h3>
+                    <p class="feature-description" data-i18n="whyChoose.feature3.desc">Comprehensive support and maintenance to ensure your systems run smoothly.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title" data-i18n="whyChoose.feature4.title">Timely Delivery</h3>
+                    <p class="feature-description" data-i18n="whyChoose.feature4.desc">We respect deadlines and deliver projects on time without compromising quality.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title" data-i18n="whyChoose.feature5.title">Secure & Scalable</h3>
+                    <p class="feature-description" data-i18n="whyChoose.feature5.desc">Built with security and scalability in mind from day one.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="2" x2="12" y2="6"></line>
+                            <line x1="12" y1="18" x2="12" y2="22"></line>
+                            <line x1="4.93" y1="4.93" x2="7.76" y2="7.76"></line>
+                            <line x1="16.24" y1="16.24" x2="19.07" y2="19.07"></line>
+                            <line x1="2" y1="12" x2="6" y2="12"></line>
+                            <line x1="18" y1="12" x2="22" y2="12"></line>
+                            <line x1="4.93" y1="19.07" x2="7.76" y2="16.24"></line>
+                            <line x1="16.24" y1="7.76" x2="19.07" y2="4.93"></line>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title" data-i18n="whyChoose.feature6.title">Innovation First</h3>
+                    <p class="feature-description" data-i18n="whyChoose.feature6.desc">We stay ahead of trends and continuously innovate to provide the best solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="process.title">Our Process</h2>
+                <p class="section-subtitle" data-i18n="process.subtitle">A streamlined approach to delivering excellence</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3 class="step-title" data-i18n="process.step1.title">Discovery & Planning</h3>
+                        <p class="step-description" data-i18n="process.step1.desc">We start by understanding your business goals, requirements, and challenges to create a comprehensive plan.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3 class="step-title" data-i18n="process.step2.title">Design & Prototyping</h3>
+                        <p class="step-description" data-i18n="process.step2.desc">Our team creates detailed designs and prototypes to visualize the solution before development begins.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3 class="step-title" data-i18n="process.step3.title">Development</h3>
+                        <p class="step-description" data-i18n="process.step3.desc">We build your solution using agile methodologies, ensuring regular updates and iterative improvements.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3 class="step-title" data-i18n="process.step4.title">Testing & Quality Assurance</h3>
+                        <p class="step-description" data-i18n="process.step4.desc">Rigorous testing ensures your system is bug-free, secure, and performs optimally across all scenarios.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3 class="step-title" data-i18n="process.step5.title">Deployment & Launch</h3>
+                        <p class="step-description" data-i18n="process.step5.desc">We handle deployment and launch, ensuring a smooth transition to production with minimal downtime.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">06</div>
+                    <div class="step-content">
+                        <h3 class="step-title" data-i18n="process.step6.title">Support & Maintenance</h3>
+                        <p class="step-description" data-i18n="process.step6.desc">Ongoing support and maintenance keep your system updated, secure, and performing at its best.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="contact.title">Get a Free Consultation</h2>
+                <p class="section-subtitle" data-i18n="contact.subtitle">Let's discuss how we can transform your business with smart systems</p>
+            </div>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label" data-i18n="form.name">Name <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="company" class="form-label" data-i18n="form.company">Company Name <span class="required">*</span></label>
+                        <input type="text" id="company" name="company" class="form-input" required>
+                        <span class="error-message" id="companyError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" class="form-label" data-i18n="form.phone">Phone Number <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" class="form-input" required>
+                        <span class="error-message" id="phoneError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="whatsapp" class="form-label" data-i18n="form.whatsapp">WhatsApp Number <span class="required">*</span></label>
+                        <input type="tel" id="whatsapp" name="whatsapp" class="form-input" required>
+                        <span class="error-message" id="whatsappError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectType" class="form-label" data-i18n="form.projectType">Project Type <span class="required">*</span></label>
+                        <select id="projectType" name="projectType" class="form-input" required>
+                            <option value="" data-i18n="form.selectProject">Select a project type</option>
+                            <option value="Website" data-i18n="form.project1">Website</option>
+                            <option value="Desktop System" data-i18n="form.project2">Desktop System</option>
+                            <option value="AI System" data-i18n="form.project3">AI System</option>
+                            <option value="Mobile Application" data-i18n="form.project4">Mobile Application</option>
+                            <option value="Automation System" data-i18n="form.project5">Automation System</option>
+                        </select>
+                        <span class="error-message" id="projectTypeError"></span>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-submit" data-i18n="form.submit">Submit Request</button>
+                        <a href="https://wa.me/201044802022" target="_blank" class="btn btn-whatsapp btn-whatsapp-form" data-i18n="form.whatsappBtn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                            <span data-i18n="form.whatsappBtn">Contact Us on WhatsApp</span>
+                        </a>
+                    </div>
+                </form>
+                <div class="form-success" id="formSuccess" style="display: none;">
+                    <div class="success-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="success-title" data-i18n="form.successTitle">Thank You!</h3>
+                    <p class="success-message" data-i18n="form.successMessage">We've received your consultation request. Our team will contact you within 24 hours.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/images/logo.png" alt="AK Tech Logo" class="footer-logo">
+                    <p class="footer-description" data-i18n="footer.description">Building smart systems for your business success.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-title" data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul class="footer-menu">
+                        <li><a href="#home" data-i18n="nav.home">Home</a></li>
+                        <li><a href="#about" data-i18n="nav.about">About</a></li>
+                        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                        <li><a href="#contact" data-i18n="footer.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4 class="footer-title" data-i18n="footer.contactUs">Contact Us</h4>
+                    <p class="footer-text" data-i18n="footer.ready">Ready to transform your business?</p>
+                    <a href="#contact" class="footer-cta" data-i18n="hero.cta1">Get Free Consultation</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">&copy; 2025 AK Tech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    
+    <!-- Email Configuration -->
+    <script src="assets/js/email-config.js"></script>
+    
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
